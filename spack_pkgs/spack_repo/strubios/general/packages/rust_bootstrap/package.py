@@ -10,16 +10,16 @@ from spack.package import *
 
 
 class RustBootstrap(BuiltinRustBootstrap):
-    """Binary bootstrap Rust compiler, with 1.100.1."""
+    """Binary bootstrap Rust compiler, with 1.99.1."""
 
-    # The binary Rust 1.100.1 to build rust@1.100.1 with (see the rust override); builtin stops
+    # The binary Rust 1.99.1 to build rust@1.100.1 with (see the rust override); builtin stops
     # at 1.96.0. sha256 from the .sha256 files on static.rust-lang.org, Linux only.
-    # Remove this override once builtin has 1.99 or 1.100.
+    # Remove this override once builtin has 1.99.
     new_releases = {
-        "1.100.1": {
+        "1.99.1": {
             "linux": {
-                "x86_64": "cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea",
-                "aarch64": "480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153",
+                "x86_64": "231fcae47ee950621374725b5fc3b5441d2fbda2955ac45dd7dc816d8876cfe7",
+                "aarch64": "a48fb1e853be56ce9b8e2751f5464dbd5e16440cd81e237920f3a5e7e806333e",
             }
         }
     }
